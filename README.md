@@ -1,6 +1,6 @@
 # rift-revenue-lab
-
-Nate, this is a one-screen lab for the question that decides Rift's growth: **where does the paywall go, and how do we frame it?**
+https://rift-revenue-lab.vercel.app/
+This is a one-screen lab for the question that decides Rift's growth: **where does the paywall go, and how do we frame it?**
 
 Move a lever on the left. The revenue math and the iPhone on the right both update.
 
